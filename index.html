@@ -1,0 +1,589 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Support and privacy policy for RealLife Inventory, a private net worth and asset tracking app.">
+  <title>RealLife Inventory | Support & Privacy Policy</title>
+  <style>
+    :root {
+      --bg: #080b0f;
+      --panel: #11161d;
+      --panel-soft: #151b24;
+      --text: #eef3f8;
+      --muted: #a7b1bd;
+      --subtle: #758292;
+      --line: rgba(255, 255, 255, 0.1);
+      --accent: #8fd7b4;
+      --accent-strong: #b8f0d3;
+      --shadow: 0 24px 70px rgba(0, 0, 0, 0.34);
+      --radius: 8px;
+      --max-width: 1080px;
+      --support-email: "adamfilip1@seznam.cz";
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      color: var(--text);
+      background:
+        radial-gradient(circle at top left, rgba(143, 215, 180, 0.12), transparent 30rem),
+        linear-gradient(180deg, #0b0f14 0%, var(--bg) 42%, #07090c 100%);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.6;
+    }
+
+    a {
+      color: var(--accent-strong);
+      text-decoration: none;
+      text-underline-offset: 0.18em;
+    }
+
+    a:hover,
+    a:focus-visible {
+      text-decoration: underline;
+    }
+
+    .page {
+      width: min(100%, var(--max-width));
+      margin: 0 auto;
+      padding: 32px 22px 24px;
+    }
+
+    header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      padding: 8px 0 56px;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      min-width: 0;
+      color: var(--text);
+      font-weight: 700;
+      letter-spacing: 0;
+    }
+
+    .mark {
+      display: grid;
+      width: 36px;
+      height: 36px;
+      place-items: center;
+      flex: 0 0 auto;
+      border: 1px solid rgba(143, 215, 180, 0.38);
+      border-radius: var(--radius);
+      background: linear-gradient(145deg, rgba(143, 215, 180, 0.2), rgba(255, 255, 255, 0.05));
+      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.22);
+      color: var(--accent-strong);
+      font-size: 0.9rem;
+      font-weight: 800;
+    }
+
+    nav {
+      display: flex;
+      align-items: center;
+      gap: 18px;
+      flex-wrap: wrap;
+      justify-content: flex-end;
+      font-size: 0.92rem;
+    }
+
+    nav a {
+      color: var(--muted);
+    }
+
+    nav a:hover,
+    nav a:focus-visible {
+      color: var(--text);
+    }
+
+    .hero {
+      display: grid;
+      grid-template-columns: minmax(0, 1.35fr) minmax(280px, 0.65fr);
+      gap: 32px;
+      align-items: stretch;
+      padding-bottom: 56px;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .hero-copy {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      min-height: 420px;
+    }
+
+    .eyebrow {
+      margin: 0 0 16px;
+      color: var(--accent);
+      font-size: 0.84rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+
+    h1,
+    h2,
+    h3,
+    p {
+      margin-top: 0;
+    }
+
+    h1 {
+      max-width: 760px;
+      margin-bottom: 18px;
+      font-size: clamp(3rem, 8vw, 6.6rem);
+      line-height: 0.94;
+      letter-spacing: 0;
+    }
+
+    .lead {
+      max-width: 720px;
+      margin-bottom: 28px;
+      color: var(--muted);
+      font-size: clamp(1.05rem, 2vw, 1.25rem);
+    }
+
+    .actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .button {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 46px;
+      padding: 0 18px;
+      border: 1px solid rgba(143, 215, 180, 0.32);
+      border-radius: var(--radius);
+      background: rgba(143, 215, 180, 0.12);
+      color: var(--accent-strong);
+      font-weight: 700;
+    }
+
+    .button.secondary {
+      border-color: var(--line);
+      background: rgba(255, 255, 255, 0.04);
+      color: var(--text);
+    }
+
+    .summary {
+      align-self: center;
+      padding: 24px;
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      background: linear-gradient(180deg, rgba(255, 255, 255, 0.07), rgba(255, 255, 255, 0.035));
+      box-shadow: var(--shadow);
+    }
+
+    .summary h2 {
+      margin-bottom: 14px;
+      font-size: 1rem;
+      color: var(--text);
+    }
+
+    .metrics {
+      display: grid;
+      gap: 12px;
+      margin: 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    .metrics li {
+      display: flex;
+      justify-content: space-between;
+      gap: 16px;
+      padding: 13px 0;
+      border-bottom: 1px solid var(--line);
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+
+    .metrics li:last-child {
+      border-bottom: 0;
+    }
+
+    .metrics strong {
+      color: var(--text);
+      font-size: 0.96rem;
+      text-align: right;
+    }
+
+    main {
+      padding: 56px 0;
+    }
+
+    .section-grid {
+      display: grid;
+      grid-template-columns: 0.55fr 1fr;
+      gap: 34px;
+      padding: 36px 0;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .section-grid:first-child {
+      padding-top: 0;
+    }
+
+    .section-grid:last-child {
+      border-bottom: 0;
+    }
+
+    .section-title {
+      position: sticky;
+      top: 22px;
+      align-self: start;
+    }
+
+    h2 {
+      margin-bottom: 10px;
+      font-size: clamp(1.5rem, 3vw, 2.25rem);
+      line-height: 1.12;
+      letter-spacing: 0;
+    }
+
+    .section-title p {
+      max-width: 320px;
+      color: var(--subtle);
+      font-size: 0.98rem;
+    }
+
+    .content {
+      display: grid;
+      gap: 16px;
+      color: var(--muted);
+      font-size: 1.02rem;
+    }
+
+    .content p {
+      margin-bottom: 0;
+    }
+
+    .content-card {
+      padding: 22px;
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      background: rgba(255, 255, 255, 0.035);
+    }
+
+    .content-card h3 {
+      margin-bottom: 8px;
+      color: var(--text);
+      font-size: 1.05rem;
+    }
+
+    .list {
+      display: grid;
+      gap: 10px;
+      margin: 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    .list li {
+      position: relative;
+      padding-left: 18px;
+    }
+
+    .list li::before {
+      position: absolute;
+      top: 0.72em;
+      left: 0;
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: var(--accent);
+      content: "";
+    }
+
+    .note {
+      color: var(--subtle);
+      font-size: 0.95rem;
+    }
+
+    .contact-box {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 18px;
+      flex-wrap: wrap;
+      padding: 20px 22px;
+      border: 1px solid rgba(143, 215, 180, 0.26);
+      border-radius: var(--radius);
+      background: rgba(143, 215, 180, 0.08);
+    }
+
+    .contact-box strong {
+      display: block;
+      color: var(--text);
+      font-size: 1.02rem;
+    }
+
+    footer {
+      display: flex;
+      justify-content: space-between;
+      gap: 18px;
+      flex-wrap: wrap;
+      padding: 24px 0 0;
+      border-top: 1px solid var(--line);
+      color: var(--subtle);
+      font-size: 0.92rem;
+    }
+
+    @media (max-width: 780px) {
+      .page {
+        padding: 22px 18px;
+      }
+
+      header {
+        align-items: flex-start;
+        padding-bottom: 42px;
+      }
+
+      nav {
+        gap: 12px;
+      }
+
+      .hero,
+      .section-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .hero {
+        gap: 22px;
+        padding-bottom: 44px;
+      }
+
+      .hero-copy {
+        min-height: auto;
+      }
+
+      h1 {
+        font-size: clamp(3rem, 16vw, 4.8rem);
+      }
+
+      .summary {
+        width: 100%;
+      }
+
+      .section-title {
+        position: static;
+      }
+
+      main {
+        padding: 44px 0;
+      }
+
+      .section-grid {
+        gap: 16px;
+        padding: 32px 0;
+      }
+    }
+
+    @media (max-width: 540px) {
+      header {
+        flex-direction: column;
+      }
+
+      nav {
+        justify-content: flex-start;
+      }
+
+      .actions,
+      .button {
+        width: 100%;
+      }
+
+      .contact-box {
+        align-items: stretch;
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- To change the public support address, update the email text and mailto links below. -->
+  <div class="page">
+    <header aria-label="Site header">
+      <a class="brand" href="#top" aria-label="RealLife Inventory home">
+        <span class="mark" aria-hidden="true">RLI</span>
+        <span>RealLife Inventory</span>
+      </a>
+      <nav aria-label="Primary navigation">
+        <a href="#support">Support</a>
+        <a href="#privacy">Privacy</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <section id="top" class="hero" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow">Private wealth overview</p>
+        <h1 id="hero-title">RealLife Inventory</h1>
+        <p class="lead">
+          A focused iOS app for tracking net worth, accounts, cash, investments, vehicles,
+          real estate, and other real-life assets in one clear personal inventory.
+        </p>
+        <div class="actions" aria-label="Primary actions">
+          <a class="button" href="mailto:adamfilip1@seznam.cz">Contact Support</a>
+          <a class="button secondary" href="#privacy">Read Privacy Policy</a>
+        </div>
+      </div>
+
+      <aside class="summary" aria-label="Application summary">
+        <h2>Designed for personal financial clarity</h2>
+        <ul class="metrics">
+          <li><span>Primary purpose</span><strong>Net worth tracking</strong></li>
+          <li><span>Asset coverage</span><strong>Cash, accounts, investments, property</strong></li>
+          <li><span>Data approach</span><strong>Local-first storage</strong></li>
+          <li><span>Tracking on this page</span><strong>None</strong></li>
+        </ul>
+      </aside>
+    </section>
+
+    <main>
+      <section class="section-grid" aria-labelledby="about-title">
+        <div class="section-title">
+          <h2 id="about-title">About the App</h2>
+          <p>A straightforward private inventory for the things that make up your financial life.</p>
+        </div>
+        <div class="content">
+          <p>
+            RealLife Inventory helps users maintain a structured overview of their assets and
+            liabilities. The app is intended for personal organization, planning, and visibility
+            into net worth over time.
+          </p>
+          <div class="content-card">
+            <h3>What you can track</h3>
+            <ul class="list">
+              <li>Bank accounts, cash balances, and other liquid holdings.</li>
+              <li>Investments, brokerage accounts, retirement accounts, and similar positions.</li>
+              <li>Cars, real estate, collectibles, and other personal assets.</li>
+              <li>Liabilities or adjustments that help create a realistic net worth view.</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section id="support" class="section-grid" aria-labelledby="support-title">
+        <div class="section-title">
+          <h2 id="support-title">Support / Contact</h2>
+          <p>Use this page as the official support destination for RealLife Inventory.</p>
+        </div>
+        <div class="content">
+          <p>
+            For help with the app, questions about your data, or feedback about RealLife Inventory,
+            contact support by email. Please include your device model, iOS version, app version,
+            and a short description of the issue when relevant.
+          </p>
+          <div class="contact-box">
+            <div>
+              <strong>Support email</strong>
+              <span><a href="mailto:adamfilip1@seznam.cz">adamfilip1@seznam.cz</a></span>
+            </div>
+            <a class="button" href="mailto:adamfilip1@seznam.cz">Send Email</a>
+          </div>
+        </div>
+      </section>
+
+      <section id="privacy" class="section-grid" aria-labelledby="privacy-title">
+        <div class="section-title">
+          <h2 id="privacy-title">Privacy Policy</h2>
+          <p>RealLife Inventory is built for personal financial information and treats privacy as a core requirement.</p>
+        </div>
+        <div class="content">
+          <p class="note">Effective date: June 16, 2026</p>
+          <p>
+            RealLife Inventory is designed to help users organize personal financial and asset
+            information. The app does not sell personal data to third parties.
+          </p>
+          <div class="content-card">
+            <h3>Information handled by the app</h3>
+            <p>
+              Users may enter financial account names, balances, cash amounts, investment values,
+              vehicle information, real estate information, notes, and other asset or liability
+              details. This information is used to display and calculate the user's personal
+              inventory and net worth inside the app.
+            </p>
+          </div>
+          <div class="content-card">
+            <h3>No tracking on this website</h3>
+            <p>
+              This support website does not use analytics, cookies, external scripts, advertising
+              pixels, or tracking technologies.
+            </p>
+          </div>
+          <div class="content-card">
+            <h3>Third-party sharing</h3>
+            <p>
+              RealLife Inventory does not sell personal information. Personal data is not shared
+              with third parties for advertising or cross-app tracking.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section-grid" aria-labelledby="storage-title">
+        <div class="section-title">
+          <h2 id="storage-title">Data Storage</h2>
+          <p>Financial inventory data should stay under the user's control.</p>
+        </div>
+        <div class="content">
+          <p>
+            RealLife Inventory stores user-entered inventory data locally on the user's device for
+            the app's core functionality. If the app does not use a server, this means the developer
+            does not operate a separate backend that receives or stores the user's inventory data.
+          </p>
+          <p>
+            Users are responsible for managing their device security, iOS backups, and any export or
+            sharing actions they choose to perform outside the app.
+          </p>
+          <div class="content-card">
+            <h3>User control</h3>
+            <p>
+              Data entered into the app is intended for the user's personal use. If a future version
+              introduces account sync, cloud storage, or server-based features, the privacy policy
+              should be updated to describe those features clearly before use.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact" class="section-grid" aria-labelledby="contact-title">
+        <div class="section-title">
+          <h2 id="contact-title">Contact</h2>
+          <p>Questions about support, privacy, or the app can be sent by email.</p>
+        </div>
+        <div class="content">
+          <div class="contact-box">
+            <div>
+              <strong>RealLife Inventory Support</strong>
+              <span><a href="mailto:adamfilip1@seznam.cz">adamfilip1@seznam.cz</a></span>
+            </div>
+            <a class="button" href="mailto:adamfilip1@seznam.cz">Contact</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <span>&copy; 2026 RealLife Inventory</span>
+      <span>Support and Privacy Policy for the RealLife Inventory iOS app.</span>
+    </footer>
+  </div>
+</body>
+</html>
